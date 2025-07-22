@@ -1,0 +1,11 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    color: lightgrey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+

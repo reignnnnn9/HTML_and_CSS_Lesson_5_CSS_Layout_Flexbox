@@ -1,0 +1,52 @@
+.container {
+    border: 2px solid black;
+    padding: 20px;
+    height: 200px;
+    display: flex;
+}
+
+.item {
+    background: gray;
+    color: white;
+    padding: 20px;
+    margin: 5px;
+}
+
+.flex-direction { 
+flex-direction: column-reverse;
+}
+
+.justify-content {
+    justify-content: flex-end;
+    justify-content: space-around;
+}
+
+.align-items {
+    align-items: flex-end;
+}
+
+.tall {
+    font: 2rem;
+}
+
+.item2 {
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: auto;
+}
+
+.sidebar {
+    flex: 0 0 250px;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.flexible {
+    flex: 1 1 200px;
+}
